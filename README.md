@@ -1,4 +1,4 @@
-# 🧠 Buffett Skill — Warren Buffett Agent Skill (SKILL.md)
+# warren Buffett Skill — Warren Buffett Agent Skill (SKILL.md)
 
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-Open%20Standard-blue)](https://agentskills.io/specification)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
